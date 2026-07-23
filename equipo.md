@@ -1,3 +1,3 @@
-#Equipo del proyecto
+#Responsable del repositorio: Luis
 
 Responsable del repositorio: pendiente
