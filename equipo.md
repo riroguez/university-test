@@ -1,3 +1,4 @@
-#Equipo del repositorio de: Ana
+# Equipo de proyecto
 
+Responsables del repositorio: Ana y Luis
 
