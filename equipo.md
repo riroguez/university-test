@@ -1,3 +1,3 @@
-#Equipo del proyecto
+#Equipo del repositorio de: Ana
 
-Responsable del repositorio: pendiente
+
