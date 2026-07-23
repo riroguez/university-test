@@ -5,3 +5,6 @@ Gestionar el backlog, los riesgos y los cambios de un proyecto utilizando contro
 
 ### Estado 
 Proyecto Iniado 
+
+# Metodoloía
+El proyecto será gestionado de forma iterativa e incremental
